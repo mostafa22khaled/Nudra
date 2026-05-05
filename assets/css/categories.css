@@ -1,0 +1,156 @@
+@import url('./fonts.css');
+
+body {
+    background-color: #0A0F18;
+}
+
+
+.custom-tabs {
+    background: #bfbfbf;
+    padding: 12px;
+    border-radius: 16px;
+    gap: 10px;
+}
+
+.custom-tabs .nav-link {
+    background: #fff;
+    color: #333;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 22px;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s ease;
+}
+
+.custom-tabs .nav-link i {
+    font-size: 16px;
+}
+
+.custom-tabs .nav-link:hover {
+    background: #f1f1f1;
+}
+
+.custom-tabs .nav-link.active {
+    background: var(--liner-color);
+    color: #fff;
+    box-shadow: 0 6px 15px rgba(255, 152, 0, 0.4);
+}
+
+
+/* ========== product ========== */
+.item-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border 0.3s ease;
+}
+
+.item-card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    border-color: var(--third-color);
+}
+
+.item-card:hover .itemBody h3 {
+    color: var(--second-color);
+}
+
+
+/* ========== Image ========== */
+.itemImage {
+    position: relative;
+    overflow: hidden;
+}
+
+.itemImage img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.item-card:hover .itemImage img {
+    transform: scale(1.15);
+}
+
+/* ========== Rate ========== */
+.badge-top {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    min-width: 64px;
+    height: 28px;
+    padding: 0 12px;
+    background: #ff9800;
+    color: #fff;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ========== Body ========== */
+.itemBody {
+    padding: 16px;
+}
+
+.itemBody h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+/* ========== Rate & Year ========== */
+.rate {
+    gap: 4px;
+    color: var(--primary-color);
+    font-size: 14px;
+}
+
+.itemYear {
+    gap: 8px;
+    font-size: 14px;
+    color: #777;
+}
+
+/* ========== Progress ========== */
+.progress {
+    height: 5px;
+    background: #f0f0f0;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: var(--liner-color);
+    border-radius: 5px;
+}
+
+/* ========== Filter ========== */
+
+.filter-card {
+    border-radius: 20px;
+}
+
+.filter-card label {
+    font-weight: 600;
+}
+
+.form-range::-webkit-slider-thumb {
+    background-color: #f59e0b;
+}
+
+.form-range::-webkit-slider-runnable-track {
+    background-color: #e5e7eb;
+}
+

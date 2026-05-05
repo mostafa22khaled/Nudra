@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نُدرة - الملف الشخصي</title>
+
+    <!-- =========== Bootstrap =========== -->
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
+
+    <!-- ======= Font Awesome ======= -->
+    <link rel="stylesheet" href="../assets/css/all.min.css" />
+
+    <!-- --------- Stylesheets ----------- -->
+    <link rel="stylesheet" href="../assets/css/categories.css">
+    <!-- --------- Stylesheets ----------- -->
+    <link rel="stylesheet" href="../assets/css/profile.css">
+
+</head>
+
+<body>
+    <!-- ========== Navbar ========== -->
+    <div id="navbar"></div>
+    <main>
+
+        <!-- ========== Profile data ========== -->
+        <section class="profile-wrapper container my-5">
+
+            <div class="profile-card">
+
+                <!-- ===== Header ===== -->
+                <div class="profile-header d-flex flex-column flex-md-row gap-4 text-center text-md-start">
+
+                    <div class="profile-info flex-grow-1">
+                        <h2>أحمد سعد</h2>
+
+                        <ul class="profile-meta d-flex justify-content-evenly">
+                            <li><i class="fa-solid fa-location-dot"></i> المنوفية، مصر</li>
+                            <li><i class="fa-solid fa-phone"></i> +20 115 300 8952</li>
+                            <li><i class="fa-solid fa-envelope"></i> ahmed.saad@gmail.com</li>
+                            <li><i class="fa-solid fa-calendar"></i> عضو منذ ديسمبر 2025</li>
+                        </ul>
+                    </div>
+
+                    <div class="profile-avatar mx-auto mx-md-0">
+                        <img src="../assets/images/item_36.webp" alt="User">
+                        <button class="camera-btn">
+                            <i class="fa-solid fa-camera"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- ===== Edit Button ===== -->
+                <div class="edit-btn text-center text-md-start">
+                    <button>
+                        <i class="fa-solid fa-pen"></i>
+                        تعديل الملف الشخصي
+                    </button>
+                </div>
+
+                <!-- ===== Stats ===== -->
+                <div class="profile-stats">
+                    <div class="row g-4">
+
+                        <div class="col-12 col-md-4">
+                            <div class="stat-card">
+                                <i class="fa-regular fa-heart stat-icon"></i>
+                                <h3>3</h3>
+                                <p>قطع في المفضلة</p>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-4">
+                            <div class="stat-card highlight">
+                                <i class="fa-solid fa-sack-dollar stat-icon"></i>
+                                <h3>450,000 <span>ج.م</span></h3>
+                                <p>القيمة الإجمالية</p>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-4">
+                            <div class="stat-card">
+                                <i class="fa-solid fa-gem stat-icon"></i>
+                                <h3>24</h3>
+                                <p>قطع في المجموعة</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ========== Profile Detail ========== -->
+        <section>
+
+            <div class="container my-5">
+
+                <!-- Tabs Navigation -->
+                <ul class="nav custom-tabs mb-4" id="collectionTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#myCollection"
+                            type="button">
+                            <i class="fa-solid fa-box-archive"></i>
+                            مجموعتي
+                        </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#favorites" type="button">
+                            <i class="fa-regular fa-heart"></i>
+                            المفضلة
+                        </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#activities" type="button">
+                            <i class="fa-regular fa-clock"></i>
+                            النشاطات
+                        </button>
+                    </li>
+                </ul>
+
+                <!-- Tabs Content -->
+                <div class="tab-content">
+
+                    <!-- My Collection -->
+                    <div class="tab-pane fade show active" id="myCollection">
+
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h2 class="section-title">مجموعتي الخاصة</h2>
+
+                            <button class="add-btn">
+                                <i class="fa-solid fa-plus"></i>
+                                إضافة قطعة جديدة
+                            </button>
+                        </div>
+
+                        <div class="row g-4">
+
+                            <!-- Item Card -->
+                            <div class="col-12 col-sm-6 col-lg-3">
+                                <div class="item-card">
+                                    <span class="time-badge">منذ شهر</span>
+
+                                    <img src="assets/images/glasses.png" alt="">
+
+                                    <div class="item-body">
+                                        <small class="category">نظارات نادرة</small>
+                                        <h6>نظارة كارتيه</h6>
+                                        <p class="price">8,500 ريال</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Favorites -->
+                    <div class="tab-pane fade" id="favorites">
+                        <p class="text-muted bg-info p-3 rounded-2">لا توجد عناصر مفضلة</p>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="tab-pane fade" id="activities">
+                        <p class="text-muted bg-info p-3 rounded-2">لا توجد نشاطات حالياً</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- =========== Footer =========== -->
+    <div id="footer"></div>
+
+    <script src="../assets/js/navbar.js"></script>
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../layout/components.js"></script>
+    <script src="../assets/js/profile.js"></script>
+</body>
+
+</html>

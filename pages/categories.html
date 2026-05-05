@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+   
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <!-- =========== Bootstrap =========== -->
+      <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
+      
+   <!-- ======= Font Awesome ======= -->
+   <link rel="stylesheet" href="../assets/css/all.min.css" />
+   
+   <!-- --------- Stylesheets ----------- -->
+   <link rel="stylesheet" href="../assets/css/categories.css">
+   
+   <title>categories</title>
+</head>
+
+<body>
+   
+   <!-- ========== Navbar ========== -->
+   <div id="navbar"></div>
+   
+   
+   <!-- ========== Main contact ========== -->
+   <main>
+      <div class="container">
+         <div class="text-center m-5">
+            <div class="h1 mb-3 m-top">
+               <h2>استكشف القطع النادرة</h2>
+            </div>
+            <div class="p">
+               <p>اكتشف مجموعة استثنائية من القطع النادرة عبر التاريخ</p>
+            </div>
+         </div>
+         <ul class="nav custom-tabs" id="myTab" role="tablist">
+
+            <li class="nav-item" role="presentation">
+               <button class="nav-link active" id="all-tab" data-bs-toggle="tab" data-bs-target="#all" type="button"
+                  role="tab" aria-controls="all" aria-selected="true">
+                  <i class="fa-solid fa-border-all"></i>
+                  <span>الكل</span>
+               </button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+               <button class="nav-link" id="watches-tab" data-bs-toggle="tab" data-bs-target="#watches" type="button"
+                  role="tab" aria-controls="watches" aria-selected="false">
+                  <i class="fa-regular fa-clock"></i>
+                  <span>ساعات فاخرة</span>
+               </button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+               <button class="nav-link" id="cars-tab" data-bs-toggle="tab" data-bs-target="#cars" type="button"
+                  role="tab" aria-controls="cars" aria-selected="false">
+                  <i class="fa-solid fa-car-side"></i>
+                  <span>سيارات كلاسيكية</span>
+               </button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+               <button class="nav-link" id="antiques-tab" data-bs-toggle="tab" data-bs-target="#antiques" type="button"
+                  role="tab" aria-controls="antiques" aria-selected="false">
+                  <i class="fa-solid fa-gem"></i>
+                  <span>تحف أثرية</span>
+               </button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+               <button class="nav-link" id="coins-tab" data-bs-toggle="tab" data-bs-target="#coins" type="button"
+                  role="tab" aria-controls="coins" aria-selected="false">
+                  <i class="fa-solid fa-coins"></i>
+                  <span>عملات نادرة</span>
+               </button>
+            </li>
+
+         </ul>
+
+         <!-- ========== Filter ========== -->
+         <div class="container my-4">
+            <div class="filter-card p-4 rounded-4 shadow-sm bg-white">
+
+               <div class="row g-4 align-items-center">
+
+                  <div class="col-md-4">
+                     <label class="mb-2 d-block">ترتيب حسب</label>
+                     <select id="sortBy" class="form-select">
+                        <option value="">اختر</option>
+                        <option value="year">السنة</option>
+                        <option value="rarity">درجة الندرة</option>
+                     </select>
+                  </div>
+
+                  <div class="col-md-4">
+                     <label class="mb-2 d-block">
+                        درجة الندرة الأدنى :
+                        <span id="rarityValue">0</span>
+                     </label>
+                     <input type="range" id="rarityRange" class="form-range" min="0" max="100" value="0" />
+                  </div>
+
+                  <div class="col-md-4">
+                     <label class="mb-2 d-block">نطاق السنة</label>
+                     <div class="d-flex gap-2">
+                        <input type="number" id="yearFrom" class="form-control" placeholder="من">
+                        <input type="number" id="yearTo" class="form-control" placeholder="إلى">
+                     </div>
+                  </div>
+
+               </div>
+
+            </div>
+         </div>
+         <br>
+
+         <div class="tab-content my-5" id="myTabContent">
+            <div class="tab-pane fade show active" id="all" role="tabpanel" aria-labelledby="all-tab" tabindex="0">
+               <div class="row g-3 my-5">
+                  <!-- =========== pr_1 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1962" data-rarity="89">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">89/100</span>
+                           <img src="../assets/images/item_1.jpg" alt="سيارة">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>فيراري 250 GTO</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1962</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+                  <!-- =========== pr_2 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1968" data-rarity="75">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">75/100</span>
+                           <img src="../assets/images/item_13.jpg" alt="ساعة">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>رولكس دايتونا بول نيومان</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1968</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+                  <!-- =========== pr_3 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1955" data-rarity="97">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">97/100</span>
+                           <img src="../assets/images/item_15.jpg" alt="سيارة">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>مرسيدس 300SL جلوينج</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1955</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+                  <!-- =========== pr_4 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1972" data-rarity="55">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">55/100</span>
+                           <img src="../assets/images/item_18.webp" alt="ساعة">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>باتيك فيليب نوتيلوس</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1972</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+                  <!-- =========== pr_5 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1973" data-rarity="95">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">95/100</span>
+                           <img src="../assets/images/item_14.jpg" alt="سيارة">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>بورش 911 كاريرا RS</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1973</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+                  <!-- =========== pr_6 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1969" data-rarity="65">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">65/100</span>
+                           <img src="../assets/images/item_19.webp" alt="ساعة">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>أوميغا سبيدماستر مونووتش</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1969</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+                  <!-- =========== pr_7 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1350" data-rarity="79">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">79/100</span>
+                           <img src="../assets/images/item_8.jpg" alt="عملات">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>عملات نادرة</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1350</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+                  <!-- =========== pr_8 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="715" data-rarity="90">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">90/100</span>
+                           <img src="../assets/images/item_3.jpg" alt="عملات">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>دينار ذهبي أموي</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>715</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+                  <!-- =========== pr_9 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1350" data-rarity="99">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">100/100</span>
+                           <img src="../assets/images/item_6.jpg" alt="تمثال">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>تمثال فرعوني برونزي</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1350</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+               </div>
+            </div>
+
+            <div class="tab-pane fade" id="watches" role="tabpanel" aria-labelledby="watches-tab" tabindex="0">
+               <div class="row g-3 my-5">
+                  <!-- =========== pr_2 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1968" data-rarity="75">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">75/100</span>
+                           <img src="../assets/images/item_13.jpg" alt="ساعة">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>رولكس دايتونا بول نيومان</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1968</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+                  <!-- =========== pr_4 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1972" data-rarity="55">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">55/100</span>
+                           <img src="../assets/images/item_18.webp" alt="ساعة">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>باتيك فيليب نوتيلوس</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1972</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+                  <!-- =========== pr_6 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1969" data-rarity="65">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">65/100</span>
+                           <img src="../assets/images/item_19.webp" alt="ساعة">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>أوميغا سبيدماستر مونووتش</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1969</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="tab-pane fade" id="cars" role="tabpanel" aria-labelledby="cars-tab" tabindex="0">
+               <div class="row g-3 my-5">
+                  <!-- =========== pr_1 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1962" data-rarity="89">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">89/100</span>
+                           <img src="../assets/images/item_1.jpg" alt="سيارة">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>فيراري 250 GTO</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1962</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+                  <!-- =========== pr_3 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1955" data-rarity="97">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">97/100</span>
+                           <img src="../assets/images/item_15.jpg" alt="سيارة">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>مرسيدس 300SL جلوينج</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1955</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+                  <!-- =========== pr_5 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1973" data-rarity="95">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">95/100</span>
+                           <img src="../assets/images/item_14.jpg" alt="سيارة">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>بورش 911 كاريرا RS</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1973</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+               </div>
+            </div>
+            <div class="tab-pane fade" id="antiques" role="tabpanel" aria-labelledby="antiques-tab" tabindex="0">
+               <div class="row g-3 my-5">
+                  <!-- =========== pr_9 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1350" data-rarity="99">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">100/100</span>
+                           <img src="../assets/images/item_6.jpg" alt="تمثال">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>تمثال فرعوني برونزي</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1350</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+               </div>
+            </div>
+            <div class="tab-pane fade" id="coins" role="tabpanel" aria-labelledby="coins-tab" tabindex="0">
+               <div class="row g-3 my-5">
+
+                  <!-- =========== pr_7 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="1350" data-rarity="79">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">79/100</span>
+                           <img src="../assets/images/item_8.jpg" alt="عملات">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>عملات نادرة</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>1350</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+                  <!-- =========== pr_8 ========== -->
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 item-wrapper" data-year="715" data-rarity="90">
+                     <div class="item-card position-relative">
+
+                        <div class="itemImage">
+                           <span class="badge-top">90/100</span>
+                           <img src="../assets/images/item_3.jpg" alt="عملات">
+                        </div>
+
+                        <div class="itemBody">
+                           <h3>دينار ذهبي أموي</h3>
+
+                           <div class="body d-flex justify-content-between align-items-center mb-2">
+                              <div class="itemYear d-flex align-items-center g-4">
+                                 <i class="fa-regular fa-calendar"></i>
+                                 <span>715</span>
+                              </div>
+                              <div class="rate d-flex align-items-center">
+                                 <i class="fa-solid fa-star"></i>
+                                 <span>نادر جداً</span>
+                              </div>
+
+                           </div>
+
+                           <div class="progress mb-3">
+                              <div class="progress-bar" style="width: 99%"></div>
+                           </div>
+
+                           <div class="itemFooter d-flex justify-content-between align-items-center mt-4">
+                              <h4>استفسار</h4>
+                              <i class="fa-regular fa-heart"></i>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+
+               </div>
+            </div>
+         </div>
+      </div>
+   </main>
+
+   <!-- =========== Footer =========== -->
+   <div id="footer"></div>
+
+   <script src="../assets/js/navbar.js"></script>
+   <script src="../assets/js/bootstrap.bundle.min.js"></script>
+   <script src="../layout/components.js"></script>
+   <script src="../assets/js/categories.js"></script>
+</body>
+
+
+</html>

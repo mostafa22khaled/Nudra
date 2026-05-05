@@ -1,0 +1,259 @@
+@import url('./fonts.css');
+
+.profile-wrapper {
+    max-width: 1100px;
+}
+
+/* ===== Main Card ===== */
+.profile-card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+/* ===== Header ===== */
+.profile-header {
+    background: linear-gradient(135deg, #121826, #1f2937);
+    padding: 60px 40px 80px;
+    position: relative;
+    color: #fff;
+    text-align: right;
+}
+
+.profile-info h2 {
+    font-family: var(--primary-font);
+    font-size: 30px;
+    margin-bottom: 10px;
+    text-align: start;
+    color: var(--primary-color);
+}
+
+.profile-meta {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.profile-meta li {
+    font-size: 14px;
+    color: #d1d5db;
+    margin-bottom: 6px;
+    font-family: var(--second-font);
+}
+
+.profile-meta i {
+    margin-left: 6px;
+    color: var(--primary-color);
+}
+
+/* ===== Avatar ===== */
+.profile-avatar {
+    position: absolute;
+    right: 40px;
+    bottom: -50px;
+}
+
+.profile-avatar img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    object-fit: cover;
+    background: #fff;
+}
+
+.camera-btn {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: var(--primary-color);
+    border: none;
+    color: #000;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* ===== Edit Button ===== */
+.edit-btn {
+    padding: 70px 40px 20px;
+    text-align: left; 
+}
+
+.edit-btn button {
+    background: var(--primary-color);
+    color: #000;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-family: var(--second-font);
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* ===== Stats ===== */
+.profile-stats {
+    padding: 30px 40px 40px;
+}
+
+.stat-card {
+    background: #f9fafb;
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.stat-icon {
+    font-size: 26px;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.stat-card h3 {
+    font-size: 26px;
+    color: #111827;
+    margin-bottom: 4px;
+    font-family: var(--primary-font);
+}
+
+.stat-card h3 span {
+    font-size: 14px;
+    margin-right: 4px;
+}
+
+.stat-card p {
+    font-size: 14px;
+    color: #6b7280;
+    font-family: var(--second-font);
+}
+
+/* ===== Responsive  ===== */
+@media (max-width: 768px) {
+
+    .profile-header {
+        padding: 40px 20px 100px;
+        text-align: center;
+    }
+
+    .profile-avatar {
+        right: 50%;
+        transform: translateX(50%);
+    }
+
+    .edit-btn {
+        text-align: center;
+        padding-top: 90px;
+    }
+
+    .profile-stats {
+        padding: 20px;
+    }
+}
+
+        /* <!-- ========== Profile Detail ========== --> */
+
+
+/* ===== Tabs ===== */
+.custom-tabs {
+    border-bottom: none;
+    direction: rtl;
+    gap: 12px;
+}
+
+.custom-tabs .nav-link {
+    border: none;
+    border-radius: 12px;
+    padding: 10px 24px;
+    font-size: 14px;
+    color: #555;
+    background: #f3f4f6;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.custom-tabs .nav-link.active {
+    background: #b45309;
+    color: #fff;
+}
+
+/* ===== Section Header ===== */
+.section-title {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.add-btn {
+    background: #b45309;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ===== Item Card ===== */
+.item-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 16px;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.item-card:hover {
+    transform: translateY(-6px);
+}
+
+.item-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/* Badge */
+.time-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #b45309;
+    color: #fff;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+
+/* Body */
+.item-body .category {
+    color: #b45309;
+    font-size: 12px;
+}
+
+.item-body h6 {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.price {
+    font-weight: bold;
+    color: #b45309;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نُدرة - إنشاء حساب</title>
+
+    <!-- =========== Bootstrap =========== -->
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
+
+    <!-- ======= Font Awesome ======= -->
+    <link rel="stylesheet" href="../assets/css/all.min.css" />
+
+    <!-- --------- Stylesheets ----------- -->
+    <link rel="stylesheet" href="../assets/css/register.css">
+
+    <!-- --------- Stylesheets ----------- -->
+    <link rel="stylesheet" href="./assets/css/main.css">
+
+</head>
+
+<body>
+<div class="img">
+    <div class="register-container">
+        <a href="./login.html" class="sign">تسجيل الدخول</a>
+        <h1>انشاء حساب جديد</h1>
+        <p>سجل الان للوصول الي مجموعتك النادرة</p>
+        <div class="register-form text-center mb-4 w-100">
+            <h2 class="text-center mb-4">إنشاء حساب</h2>
+            <form class="w-100">
+                <div class="mb-3">
+                    <label for="username" class="form-label">الاسم كامل</label>
+                    <div class="email-container">
+                        <input type="text" class="form-control" id="username" placeholder="ادخل اسمك كامل">
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">البريد الإلكتروني</label>
+                    <div class="email-container">
+                        <input type="email" class="form-control" id="email" placeholder="example@gmail.com">
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">كلمة المرور</label>
+                    <div class="password-container">
+                        <input type="password" class="form-control" id="password" placeholder="............">
+                        <span class="lock-icon"><i class="fas fa-lock"></i></span>
+                            <span class="eye-icon" onclick="togglePassword()"><i class="fas fa-eye"></i></span>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">تأكيد كلمة المرور</label>
+                    <div class="password-container">
+                        <input type="password" class="form-control" id="password" placeholder=".............">
+                       <span class="lock-icon"><i class="fas fa-lock"></i></span>
+                            <span class="eye-icon" onclick="togglePassword()"><i class="fas fa-eye"></i></span>
+                    </div>
+                </div>
+                
+                <a href="../index.html" class="btn">إنشاء حساب</a>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+    <script src="../assets/js/register.js"></script>
+    <script src="../assets/js/register.js"></script>
+</body>
+
+</html>
