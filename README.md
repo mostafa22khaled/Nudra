@@ -6,8 +6,8 @@ It connects collectors and enthusiasts in one place where history, value, and un
 
 "Rarity has value" — Project slogan
 
-![image](<img width="905" height="676" alt="image" src="https://github.com/user-attachments/assets/28db4689-d3fd-4ca1-b778-c7022a898a75" />
-)
+<img width="905" height="676" alt="image" src="https://github.com/user-attachments/assets/8e1108d6-0eb2-41d2-8001-033cebf55d76" />
+
 
 
  Features
