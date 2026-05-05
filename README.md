@@ -5,7 +5,9 @@ Nudra is a web platform designed to showcase, explore, and collect rare and uniq
 It connects collectors and enthusiasts in one place where history, value, and uniqueness meet.
 
 "Rarity has value" — Project slogan
-![Uploading image.png…]()
+
+![image](<img width="905" height="676" alt="image" src="https://github.com/user-attachments/assets/28db4689-d3fd-4ca1-b778-c7022a898a75" />
+)
 
 
  Features
